@@ -87,18 +87,6 @@ Directory_tree/
 - argparse
 - Recursion
 
-## Development Status
-
-This project is currently under development.
-
-Planned improvements:
-
-- [ ] Hidden file and directory support.
-- [ ] File filtering.
-- [ ] Custom output formats.
-- [ ] Save directory tree output to a file.
-- [ ] Improved error handling.
-
 ## License
 
 This project is open-source. License information will be added later.
