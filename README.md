@@ -23,7 +23,7 @@ git clone https://github.com/YOUR_USERNAME/Directory-Tree.git
 Navigate to the project directory:
 
 ```bash
-cd Directory_tree
+cd Directory_Tree
 ```
 
 ## Usage
