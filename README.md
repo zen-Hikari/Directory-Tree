@@ -10,10 +10,6 @@ A simple command-line tool built with Python to display directory structures in 
 - Command-line argument parsing using `argparse`.
 - Customizable help and usage information.
 
-## Requirements
-
-- Python 3.10 or newer
-
 No external dependencies are required.
 
 ## Installation
@@ -21,7 +17,7 @@ No external dependencies are required.
 Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Directory_tree.git
+git clone https://github.com/YOUR_USERNAME/Directory-Tree.git
 ```
 
 Navigate to the project directory:
@@ -50,13 +46,7 @@ python main.py "D:\Games" --max-depth 1
 python main.py "D:\Games" --max-depth 3
 ```
 
-If `--max-depth` is not specified, the default value is `3`.
-
-### Display Help
-
-```powershell
-python main.py --help
-```
+If `--max-depth` is not specified, the default value is `15`.
 
 ## Example Output
 
@@ -70,14 +60,6 @@ Games
 │   └── Forza/
 └── Strategy/
     └── Civilization/
-```
-
-## Project Structure
-
-```text
-Directory_tree/
-├── main.py
-└── README.md
 ```
 
 ## Technologies
