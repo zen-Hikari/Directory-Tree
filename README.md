@@ -62,13 +62,6 @@ Games
     └── Civilization/
 ```
 
-## Technologies
-
-- Python
-- pathlib
-- argparse
-- Recursion
-
 ## License
 
 This project is open-source. License information will be added later.
